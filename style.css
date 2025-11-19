@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  background-color: hsl(330, 100%, 95%);
+  font-family: "Outfit", sans-serif;
+  padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  background-color: white;
+  width: 700px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 100px;
+}
+
+/* IMAGE */
+.image-omelette {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* HEADINGS */
+h1 {
+  font-family: "young-Serif", serif;
+  margin: 10px 0;
+}
+
+.description > p {
+  margin-bottom: 10px;
+}
+
+/* PREPARATION BOX */
+.preparation {
+  background-color: hsl(330, 100%, 98%);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 32px;
+}
+
+.preparation > ul {
+  margin-left: 20px;
+}
+
+.preparation > h3 {
+  color: hsl(332, 51%, 32%);
+  margin: 10px 0;
+}
+
+.total,
+.prep,
+.cook {
+  padding: 5px 0 10px 0;
+}
+
+hr {
+  margin: 30px 0;
+}
+
+/* INGREDIENTS */
+.ingredients > h2 {
+  color: hsl(14, 45%, 36%);
+  margin-top: 25px;
+  font-size: 30px;
+  font-family: "young-Serif", serif;
+}
+
+.ingredients > ul > li {
+  padding-top: 13px;
+  margin-left: 20px;
+  text-indent: 10px;
+}
+
+.ingredients > ul > li::marker {
+  color: hsl(14, 45%, 36%);
+}
+
+/* INSTRUCTIONS */
+.instructions > h2 {
+  color: hsl(14, 45%, 36%);
+  margin-top: 25px;
+  font-size: 30px;
+  font-family: "young-Serif", serif;
+}
+
+.instructions > ol > li {
+  padding-top: 13px;
+  margin-left: 20px;
+  padding-left: 10px;
+}
+
+.instructions > ol > li::marker {
+  color: hsl(14, 45%, 36%);
+}
+
+/* NUTRITION TITLE */
+.nutrition > h3 {
+  color: hsl(14, 45%, 36%);
+  margin-top: 25px;
+  font-size: 30px;
+  font-family: "young-Serif", serif;
+}
+
+.nutritional-value {
+  margin-top: 15px;
+}
+
+.nutritional-value > hr {
+  margin: 15px 0;
+}
+
+.nutrition-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.nutrition-row span:last-child {
+  color: hsl(14, 45%, 36%);
+  font-weight: bold;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .ingredients > h2,
+  .instructions > h2,
+  .nutrition > h3 {
+    font-size: 24px;
+  }
+
+  .nutrition-row {
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+}
